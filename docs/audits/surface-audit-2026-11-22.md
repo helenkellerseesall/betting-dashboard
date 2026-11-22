@@ -1,0 +1,35 @@
+# Weekly Surface Audit — 2026-11-22
+
+**1 MISMATCH(ES)** — the record and its surfaces disagree:
+
+| surface | status | detail |
+|---|---|---|
+| MY BETS | OK | 16 realMoney rows all served (lifetime lens) |
+| TOP PICKS | OK | 0 served picks all trace to the record |
+| DAILY 3 | OK | 7 recent cards consistent with their twins |
+| LADDER LAB | OK | serves (0 rungs, shadow=true) |
+| /status | **MISMATCH** | health payload MISSING |
+
+## Graduation board (caged → bettable)
+
+**⚠ STALLED: parlay_gate** — exam counters flat; named rows need a human.
+
+| status | surface | nights | decided | paper units (in-sample) | trend | unlock |
+|---|---|---|---|---|---|---|
+| caged | stolenBases exam | 1/1 | 64500/150 | — | refit artifact — advances when the exam re-runs | exam PASS — all eligible buckets within max(1.5pp, 20% relative), n≥150/bucket |
+| caged | doubles exam | 1/1 | 79511/150 | — | refit artifact — advances when the exam re-runs | exam PASS — all eligible buckets within max(1.5pp, 20% relative), n≥150/bucket |
+| caged | triples exam | 1/1 | 48351/150 | — | refit artifact — advances when the exam re-runs | exam PASS — all eligible buckets within max(1.5pp, 20% relative), n≥150/bucket |
+| caged | totalBases exam | 1/1 | 252830/150 | — | refit artifact — advances when the exam re-runs | PASS_WITH_CORRECTION maps + the gated runbook re-point + operator approval |
+| caged | rbis exam | 1/1 | 140851/150 | — | refit artifact — advances when the exam re-runs | PASS_WITH_CORRECTION maps + the gated runbook re-point + operator approval |
+| caged | NB ladder / rung-scan gate | 70/14 | 10524/300 | -1221.66u | -35.25u vs 7 slates ago | 14 nights · 300 decided · pooled gap ≤1.5pp · ≥0u · split-half agreement |
+| caged | scanner cure A (market-blend) | 65/14 | 14321/300 | -1303.86u | -35u vs 7 slates ago | per-column gate + counterfactual kill bar (G3-L3) |
+| caged | scanner cure B (consensus-margin) | 65/14 | 8798/300 | -1015.23u | -51.45u vs 7 slates ago | per-column gate + counterfactual kill bar (G3-L3) |
+| caged | scanner cure C (opposition-cond) | 45/14 | 2568/300 | -334.44u | -22.86u vs 7 slates ago | per-column gate + counterfactual kill bar (G3-L3) |
+| **STALLED** | parlay pricer paper gate | 50/14 | 5910/100 | -5865u | +0u vs 7 slates ago | 14 nights · 100 settled · ≤3pp price error · ≥0u · operator approval |
+| caged | market-prob-as-prior (SHADOW logging) | 18/14 | 38849 | — | shadow logging — zero served-surface effect | 3 bars, conjunctive (spec §4): shadow Brier(p_final) ≤ Brier(p_market) AND ≤ Brier(p_model) AND CLV-positive share ≥ current selection — operator makes the flip call with the numbers in hand |
+
+## Daily 3 receipts
+
+chain ✓ INTACT · 50 link(s) on file.
+
+Doctrine: the operator stops being the QA department by design, not luck — mismatches here are critic-grade findings and get root-caused, never hand-fixed.
